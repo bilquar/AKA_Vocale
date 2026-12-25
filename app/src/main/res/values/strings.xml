@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Écho Vocal</string>
+    <string name="app_subtitle">Gemini Flash · Synthèse expressive TTS</string>
+
+    <!-- Status Pills -->
+    <string name="status_idle">Studio prêt</string>
+    <string name="status_generating_text">Gemini Flash rédige…</string>
+    <string name="status_generating_audio">Gemini TTS prépare la voix…</string>
+    <string name="status_speaking">Lecture vocale en cours</string>
+    <string name="status_paused">Lecture en pause</string>
+    <string name="status_ready">Réponse prête</string>
+    <string name="status_error">Erreur</string>
+
+    <!-- Firebase Required Notice -->
+    <string name="firebase_notice_title">Mode aperçu — Firebase requis pour Gemini</string>
+    <string name="firebase_notice_body">Les réponses Gemini Flash et la voix Gemini Flash TTS nécessitent Firebase AI Logic. Des exemples avec balises d\'expression sont affichés et lus localement en attendant.</string>
+
+    <!-- Question Input -->
+    <string name="question_section_label">Votre question</string>
+    <string name="question_input_placeholder">Posez une question à écouter à voix haute…</string>
+    <string name="question_submit_button">Valider et écouter</string>
+    <string name="question_submitting_button">Traitement en cours…</string>
+    <string name="question_clear_cd">Effacer la question</string>
+    <string name="question_empty_error">Saisissez une question avant de valider.</string>
+
+    <!-- Suggestions -->
+    <string name="suggestions_label">Idées pour essayer</string>
+    <string name="suggestion_space">Raconte-moi une anecdote étonnante sur l\'espace</string>
+    <string name="suggestion_sky">Explique simplement pourquoi le ciel est bleu</string>
+    <string name="suggestion_poem">Invente un court poème joyeux sur le matin</string>
+    <string name="suggestion_sleep">Donne-moi un rituel apaisant pour mieux dormir</string>
+
+    <!-- Voice Selector -->
+    <string name="voice_section_label">Voix Gemini TTS</string>
+    <string name="voice_kore_name">Kore</string>
+    <string name="voice_kore_desc">Posée &amp; claire</string>
+    <string name="voice_puck_name">Puck</string>
+    <string name="voice_puck_desc">Vive &amp; enjouée</string>
+    <string name="voice_aoede_name">Aoede</string>
+    <string name="voice_aoede_desc">Chaleureuse</string>
+    <string name="voice_charon_name">Charon</string>
+    <string name="voice_charon_desc">Grave &amp; calme</string>
+
+    <!-- Pipeline Steps -->
+    <string name="pipeline_step_1_title">1. Gemini Flash</string>
+    <string name="pipeline_step_1_subtitle">Réponse avec balises d\'expression</string>
+    <string name="pipeline_step_2_title">2. Gemini Flash TTS</string>
+    <string name="pipeline_step_2_subtitle">Envoi automatique &amp; lecture vocale</string>
+
+    <!-- Audio Player -->
+    <string name="audio_deck_title">Lecture vocale</string>
+    <string name="audio_sample_badge">Exemple</string>
+    <string name="audio_play_cd">Lire la réponse à voix haute</string>
+    <string name="audio_pause_cd">Mettre la lecture en pause</string>
+    <string name="audio_replay_cd">Relire depuis le début</string>
+    <string name="audio_stop_cd">Arrêter la lecture</string>
+    <string name="audio_speed_cd">Changer la vitesse de lecture</string>
+    <string name="audio_engine_local_note">Voix locale de l\'appareil (aperçu sans Firebase)</string>
+    <string name="audio_engine_simulated_note">Lecture visuelle simulée (moteur vocal indisponible)</string>
+
+    <!-- Response Card -->
+    <string name="response_card_title">Réponse expressive</string>
+    <string name="response_tags_toggle_show">Afficher les balises</string>
+    <string name="response_tags_toggle_hide">Masquer les balises</string>
+    <string name="response_tags_count_label">Balises détectées</string>
+    <string name="response_copy_cd">Copier le texte expressif</string>
+    <string name="response_copied_feedback">Texte copié</string>
+
+    <!-- Empty State -->
+    <string name="empty_state_banner_cd">Illustration abstraite d\'ondes sonores chaudes</string>
+    <string name="empty_state_title">Posez une question, écoutez-la prendre vie</string>
+    <string name="empty_state_body">Écho Vocal génère d\'abord une réponse enrichie de balises d\'expression (comme [chaleureux], [sourire] ou [pause]), puis la transmet automatiquement à la synthèse vocale.</string>
+
+    <!-- History -->
+    <string name="history_section_label">Questions récentes</string>
+    <string name="history_replay_cd">Ouvrir et réécouter cette question</string>
+    <string name="history_clear_action">Effacer</string>
+</resources>

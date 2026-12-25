@@ -1,0 +1,6 @@
+{
+  "name": "Écho Vocal",
+  "description": "Posez une question, obtenez une réponse expressive avec Gemini Flash et écoutez-la lue à voix haute avec Gemini Flash TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
